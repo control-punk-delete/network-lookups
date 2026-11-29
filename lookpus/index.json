@@ -61890,12 +61890,6 @@
     "version": 4
   },
   {
-    "cidr": "64.185.234.114/32",
-    "provider": "Bunny",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "64.185.235.90/32",
     "provider": "Bunny",
     "category": "cdn",
@@ -67957,12 +67951,6 @@
   },
   {
     "cidr": "37.156.224.15/32",
-    "provider": "G-Core",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "37.239.145.2/32",
     "provider": "G-Core",
     "category": "cdn",
     "version": 4
@@ -364951,6 +364939,12 @@
   },
   {
     "cidr": "59.82.100.0/23",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "59.82.101.0/24",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 4
@@ -886506,12 +886500,6 @@
     "version": 4
   },
   {
-    "cidr": "80.238.168.0/24",
-    "provider": "Huawei Cloud",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "80.238.169.0/24",
     "provider": "Huawei Cloud",
     "category": "hosting",
@@ -947124,6 +947112,12 @@
     "version": 4
   },
   {
+    "cidr": "16.5.116.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "16.216.27.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -947221,6 +947215,12 @@
   },
   {
     "cidr": "31.57.199.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "31.58.170.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -948150,6 +948150,12 @@
     "version": 4
   },
   {
+    "cidr": "77.105.61.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "77.107.88.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -948517,6 +948523,12 @@
   },
   {
     "cidr": "87.98.128.0/17",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "87.229.22.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -949476,6 +949488,12 @@
     "version": 4
   },
   {
+    "cidr": "143.20.33.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "143.20.60.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -949705,6 +949723,12 @@
   },
   {
     "cidr": "151.240.1.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "151.241.10.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -950269,6 +950293,12 @@
   },
   {
     "cidr": "178.94.251.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "179.77.10.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -951469,6 +951499,12 @@
   },
   {
     "cidr": "2602:fad4:47::/48",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2602:ff62:1b::/48",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 6
@@ -979290,6 +979326,18 @@
     "version": 4
   },
   {
+    "cidr": "13.60.40.210/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "16.171.43.104/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "23.27.169.42/32",
     "provider": "TOR",
     "category": "tor",
@@ -980826,12 +980874,6 @@
     "version": 4
   },
   {
-    "cidr": "37.77.56.238/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "37.114.50.18/32",
     "provider": "TOR",
     "category": "tor",
@@ -981019,12 +981061,6 @@
   },
   {
     "cidr": "45.66.35.13/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "45.66.35.14/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -981408,12 +981444,6 @@
     "version": 4
   },
   {
-    "cidr": "61.220.100.193/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "62.83.136.213/32",
     "provider": "TOR",
     "category": "tor",
@@ -981787,6 +981817,18 @@
   },
   {
     "cidr": "85.137.56.182/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "85.155.15.171/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "85.155.15.220/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -982596,6 +982638,12 @@
     "version": 4
   },
   {
+    "cidr": "116.109.57.222/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "118.163.74.160/32",
     "provider": "TOR",
     "category": "tor",
@@ -982975,18 +983023,6 @@
   },
   {
     "cidr": "150.40.127.243/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "151.240.100.189/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "151.240.100.190/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -985806,13 +985842,7 @@
     "version": 4
   },
   {
-    "cidr": "198.167.206.172/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "198.167.206.181/32",
+    "cidr": "198.167.206.156/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
