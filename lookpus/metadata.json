@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "lookup_version": "0.1.0",
-  "generated": "2026-12-04T00:38:29.274592+00:00",
+  "generated": "2026-12-05T06:59:52.595656+00:00",
   "providers": 55,
   "categories": 4,
-  "prefixes": 164479,
+  "prefixes": 164487,
   "providers_stats": [
     {
       "provider": "Akamai",
       "category": "cdn",
-      "prefixes": 10245
+      "prefixes": 10248
     },
     {
       "provider": "Bunny",
@@ -34,7 +34,7 @@
     {
       "provider": "G-Core",
       "category": "cdn",
-      "prefixes": 1809
+      "prefixes": 1803
     },
     {
       "provider": "Quic-cloud",
@@ -169,12 +169,12 @@
     {
       "provider": "Alibaba",
       "category": "hosting",
-      "prefixes": 2459
+      "prefixes": 2443
     },
     {
       "provider": "AWS",
       "category": "hosting",
-      "prefixes": 11535
+      "prefixes": 11548
     },
     {
       "provider": "Azure",
@@ -214,17 +214,17 @@
     {
       "provider": "Huawei Cloud",
       "category": "hosting",
-      "prefixes": 686
+      "prefixes": 684
     },
     {
       "provider": "IBM Cloud",
       "category": "hosting",
-      "prefixes": 413
+      "prefixes": 412
     },
     {
       "provider": "Leaseweb",
       "category": "hosting",
-      "prefixes": 2059
+      "prefixes": 2042
     },
     {
       "provider": "Linode",
@@ -234,7 +234,7 @@
     {
       "provider": "NHN Cloud",
       "category": "hosting",
-      "prefixes": 379
+      "prefixes": 381
     },
     {
       "provider": "Oracle Cloud",
@@ -244,7 +244,7 @@
     {
       "provider": "Ovh Cloud",
       "category": "hosting",
-      "prefixes": 788
+      "prefixes": 795
     },
     {
       "provider": "Rackspace",
@@ -259,12 +259,12 @@
     {
       "provider": "Tencent",
       "category": "hosting",
-      "prefixes": 3427
+      "prefixes": 3428
     },
     {
       "provider": "UpCloud",
       "category": "hosting",
-      "prefixes": 110
+      "prefixes": 125
     },
     {
       "provider": "Vultr",
@@ -279,7 +279,7 @@
     {
       "provider": "TOR",
       "category": "tor",
-      "prefixes": 1276
+      "prefixes": 1285
     }
   ]
 }
