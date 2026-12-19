@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "lookup_version": "0.1.0",
-  "generated": "2026-12-18T04:45:14.065064+00:00",
+  "generated": "2026-12-19T04:37:05.067645+00:00",
   "providers": 55,
   "categories": 4,
-  "prefixes": 159058,
+  "prefixes": 159063,
   "providers_stats": [
     {
       "provider": "Akamai",
       "category": "cdn",
-      "prefixes": 10268
+      "prefixes": 10264
     },
     {
       "provider": "Bunny",
@@ -34,7 +34,7 @@
     {
       "provider": "G-Core",
       "category": "cdn",
-      "prefixes": 1807
+      "prefixes": 1805
     },
     {
       "provider": "Quic-cloud",
@@ -169,12 +169,12 @@
     {
       "provider": "Alibaba",
       "category": "hosting",
-      "prefixes": 2452
+      "prefixes": 2450
     },
     {
       "provider": "AWS",
       "category": "hosting",
-      "prefixes": 11614
+      "prefixes": 11620
     },
     {
       "provider": "Azure",
@@ -214,7 +214,7 @@
     {
       "provider": "Huawei Cloud",
       "category": "hosting",
-      "prefixes": 684
+      "prefixes": 685
     },
     {
       "provider": "IBM Cloud",
@@ -229,7 +229,7 @@
     {
       "provider": "Linode",
       "category": "hosting",
-      "prefixes": 5511
+      "prefixes": 5513
     },
     {
       "provider": "NHN Cloud",
@@ -259,7 +259,7 @@
     {
       "provider": "Tencent",
       "category": "hosting",
-      "prefixes": 3446
+      "prefixes": 3449
     },
     {
       "provider": "UpCloud",
@@ -274,7 +274,7 @@
     {
       "provider": "Yandex",
       "category": "hosting",
-      "prefixes": 161
+      "prefixes": 162
     },
     {
       "provider": "TOR",
