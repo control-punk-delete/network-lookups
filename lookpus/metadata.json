@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "lookup_version": "0.1.0",
-  "generated": "2026-12-20T04:23:31.929286+00:00",
+  "generated": "2026-12-21T04:54:00.177159+00:00",
   "providers": 55,
   "categories": 4,
-  "prefixes": 159064,
+  "prefixes": 159063,
   "providers_stats": [
     {
       "provider": "Akamai",
@@ -174,7 +174,7 @@
     {
       "provider": "AWS",
       "category": "hosting",
-      "prefixes": 11622
+      "prefixes": 11623
     },
     {
       "provider": "Azure",
@@ -244,7 +244,7 @@
     {
       "provider": "Ovh Cloud",
       "category": "hosting",
-      "prefixes": 808
+      "prefixes": 810
     },
     {
       "provider": "Rackspace",
@@ -279,7 +279,7 @@
     {
       "provider": "TOR",
       "category": "tor",
-      "prefixes": 1351
+      "prefixes": 1347
     }
   ]
 }
