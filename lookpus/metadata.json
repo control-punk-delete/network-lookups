@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "lookup_version": "0.1.0",
-  "generated": "2026-12-25T05:18:44.547574+00:00",
+  "generated": "2026-12-26T05:18:09.273192+00:00",
   "providers": 55,
   "categories": 4,
-  "prefixes": 159161,
+  "prefixes": 159155,
   "providers_stats": [
     {
       "provider": "Akamai",
       "category": "cdn",
-      "prefixes": 10243
+      "prefixes": 10239
     },
     {
       "provider": "Bunny",
@@ -169,7 +169,7 @@
     {
       "provider": "Alibaba",
       "category": "hosting",
-      "prefixes": 2446
+      "prefixes": 2448
     },
     {
       "provider": "AWS",
@@ -259,7 +259,7 @@
     {
       "provider": "Tencent",
       "category": "hosting",
-      "prefixes": 3449
+      "prefixes": 3447
     },
     {
       "provider": "UpCloud",
@@ -279,7 +279,7 @@
     {
       "provider": "TOR",
       "category": "tor",
-      "prefixes": 1348
+      "prefixes": 1346
     }
   ]
 }

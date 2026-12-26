@@ -5082,12 +5082,6 @@
     "version": 4
   },
   {
-    "cidr": "23.1.112.0/20",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "23.1.160.0/19",
     "provider": "Akamai",
     "category": "cdn",
@@ -7675,12 +7669,6 @@
   },
   {
     "cidr": "23.34.137.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.34.144.0/20",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -22669,12 +22657,6 @@
   },
   {
     "cidr": "23.206.121.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.206.128.0/19",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -44983,12 +44965,6 @@
   },
   {
     "cidr": "2401:fdc0:a000::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
-    "cidr": "2403:c780:7203::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -357498,6 +357474,12 @@
     "version": 4
   },
   {
+    "cidr": "8.216.148.0/24",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "8.216.192.0/18",
     "provider": "Alibaba",
     "category": "hosting",
@@ -358711,6 +358693,12 @@
   },
   {
     "cidr": "43.96.34.0/24",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "43.96.35.0/24",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 4
@@ -931200,18 +931188,6 @@
     "version": 4
   },
   {
-    "cidr": "119.28.164.0/24",
-    "provider": "Tencent",
-    "category": "hosting",
-    "version": 4
-  },
-  {
-    "cidr": "119.28.165.0/24",
-    "provider": "Tencent",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "119.28.166.0/23",
     "provider": "Tencent",
     "category": "hosting",
@@ -947790,6 +947766,12 @@
     "version": 4
   },
   {
+    "cidr": "23.134.76.164/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "23.134.88.60/32",
     "provider": "TOR",
     "category": "tor",
@@ -949116,12 +949098,6 @@
     "version": 4
   },
   {
-    "cidr": "46.167.244.241/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "46.232.251.191/32",
     "provider": "TOR",
     "category": "tor",
@@ -949207,6 +949183,12 @@
   },
   {
     "cidr": "62.182.84.146/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "64.188.7.198/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949411,12 +949393,6 @@
   },
   {
     "cidr": "81.17.28.95/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "81.90.116.150/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949807,12 +949783,6 @@
   },
   {
     "cidr": "94.156.152.2/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "94.183.167.67/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -950539,6 +950509,12 @@
   },
   {
     "cidr": "107.174.63.120/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "107.175.3.57/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -951534,6 +951510,12 @@
     "version": 4
   },
   {
+    "cidr": "176.65.132.212/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "176.65.134.8/32",
     "provider": "TOR",
     "category": "tor",
@@ -951690,12 +951672,6 @@
     "version": 4
   },
   {
-    "cidr": "180.149.44.204/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "180.149.45.204/32",
     "provider": "TOR",
     "category": "tor",
@@ -951780,12 +951756,6 @@
     "version": 4
   },
   {
-    "cidr": "185.100.87.42/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "185.100.87.136/32",
     "provider": "TOR",
     "category": "tor",
@@ -951804,12 +951774,6 @@
     "version": 4
   },
   {
-    "cidr": "185.100.87.174/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "185.100.87.192/32",
     "provider": "TOR",
     "category": "tor",
@@ -951817,6 +951781,12 @@
   },
   {
     "cidr": "185.100.87.250/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "185.112.144.11/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -953742,12 +953712,6 @@
     "version": 4
   },
   {
-    "cidr": "192.210.214.33/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "192.210.214.64/32",
     "provider": "TOR",
     "category": "tor",
@@ -954060,13 +954024,13 @@
     "version": 4
   },
   {
-    "cidr": "198.167.206.168/32",
+    "cidr": "198.167.206.150/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
   },
   {
-    "cidr": "198.167.206.183/32",
+    "cidr": "198.167.206.168/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
