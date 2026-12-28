@@ -50346,6 +50346,12 @@
     "version": 6
   },
   {
+    "cidr": "2806:1070:cefe::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
     "cidr": "2a02:2370:5::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -856722,6 +856728,90 @@
     "version": 6
   },
   {
+    "cidr": "2405:f080:2282::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2283::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2284::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2285::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2286::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2287::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2288::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:2289::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228a::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228b::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228c::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228d::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228e::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2405:f080:228f::/48",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2405:f080:2400::/39",
     "provider": "Huawei Cloud",
     "category": "hosting",
@@ -948984,12 +949074,6 @@
     "version": 4
   },
   {
-    "cidr": "45.141.117.217/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "45.141.117.244/32",
     "provider": "TOR",
     "category": "tor",
@@ -950268,6 +950352,12 @@
     "version": 4
   },
   {
+    "cidr": "103.245.228.245/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "104.167.241.4/32",
     "provider": "TOR",
     "category": "tor",
@@ -950658,12 +950748,6 @@
     "version": 4
   },
   {
-    "cidr": "130.12.182.73/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "135.125.101.129/32",
     "provider": "TOR",
     "category": "tor",
@@ -950863,12 +950947,6 @@
   },
   {
     "cidr": "147.90.235.20/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "147.90.235.21/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -951187,12 +951265,6 @@
   },
   {
     "cidr": "166.70.207.2/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "167.17.32.148/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -953610,6 +953682,12 @@
     "version": 4
   },
   {
+    "cidr": "192.210.214.33/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "192.210.214.64/32",
     "provider": "TOR",
     "category": "tor",
@@ -953946,7 +954024,7 @@
     "version": 4
   },
   {
-    "cidr": "198.167.206.168/32",
+    "cidr": "198.167.206.209/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
