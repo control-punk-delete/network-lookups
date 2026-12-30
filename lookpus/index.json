@@ -14340,30 +14340,6 @@
     "version": 4
   },
   {
-    "cidr": "23.55.172.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.55.173.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.55.174.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.55.175.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "23.55.176.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -14479,12 +14455,6 @@
   },
   {
     "cidr": "23.55.239.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.55.240.0/24",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -25494,12 +25464,6 @@
     "version": 4
   },
   {
-    "cidr": "23.213.234.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "23.213.235.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -28717,12 +28681,6 @@
   },
   {
     "cidr": "23.223.18.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "23.223.19.0/24",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -33750,12 +33708,6 @@
     "version": 4
   },
   {
-    "cidr": "104.77.210.0/23",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "104.78.67.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -35335,12 +35287,6 @@
   },
   {
     "cidr": "104.110.136.0/21",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "104.110.180.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -45516,12 +45462,6 @@
     "version": 6
   },
   {
-    "cidr": "2600:1404:5c00::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
     "cidr": "2600:1404:6400::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -51504,12 +51444,6 @@
     "version": 6
   },
   {
-    "cidr": "2a02:26f0:c200::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
     "cidr": "2a02:26f0:c900::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -51523,12 +51457,6 @@
   },
   {
     "cidr": "2a02:26f0:cd00::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
-    "cidr": "2a02:26f0:ce00::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -51907,12 +51835,6 @@
   },
   {
     "cidr": "2a02:26f7:70::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
-    "cidr": "2a02:26f7:74::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -68226,6 +68148,12 @@
     "version": 4
   },
   {
+    "cidr": "62.201.196.242/32",
+    "provider": "G-Core",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "62.209.27.232/32",
     "provider": "G-Core",
     "category": "cdn",
@@ -74221,6 +74149,12 @@
   },
   {
     "cidr": "2a02:a58:11:30::2/128",
+    "provider": "G-Core",
+    "category": "cdn",
+    "version": 6
+  },
+  {
+    "cidr": "2a02:b60:42:8::242/128",
     "provider": "G-Core",
     "category": "cdn",
     "version": 6
@@ -357516,12 +357450,6 @@
     "version": 4
   },
   {
-    "cidr": "8.216.148.0/24",
-    "provider": "Alibaba",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "8.216.192.0/18",
     "provider": "Alibaba",
     "category": "hosting",
@@ -359142,12 +359070,6 @@
     "version": 4
   },
   {
-    "cidr": "43.96.127.0/24",
-    "provider": "Alibaba",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "43.97.0.0/17",
     "provider": "Alibaba",
     "category": "hosting",
@@ -359881,6 +359803,18 @@
   },
   {
     "cidr": "43.116.182.0/23",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "43.116.184.0/22",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "43.116.188.0/22",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 4
@@ -361495,12 +361429,6 @@
   },
   {
     "cidr": "47.81.32.0/19",
-    "provider": "Alibaba",
-    "category": "hosting",
-    "version": 4
-  },
-  {
-    "cidr": "47.81.53.0/24",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 4
@@ -364951,6 +364879,12 @@
   },
   {
     "cidr": "62.182.190.0/23",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "72.254.128.0/19",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 4
@@ -434976,7 +434910,19 @@
     "version": 6
   },
   {
+    "cidr": "2606:7b40:1a45:c320::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2606:7b40:1a45:c340::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a46:4320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -434994,6 +434940,12 @@
     "version": 6
   },
   {
+    "cidr": "2606:7b40:1a46:8320::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2606:7b40:1a46:c000::/60",
     "provider": "AWS",
     "category": "hosting",
@@ -435001,6 +434953,12 @@
   },
   {
     "cidr": "2606:7b40:1a47:4000::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a47:4320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435024,6 +434982,12 @@
     "version": 6
   },
   {
+    "cidr": "2606:7b40:1a49:320::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2606:7b40:1a49:340::/60",
     "provider": "AWS",
     "category": "hosting",
@@ -435031,6 +434995,18 @@
   },
   {
     "cidr": "2606:7b40:1a4c::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4c:200::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4c:320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435066,6 +435042,12 @@
     "version": 6
   },
   {
+    "cidr": "2606:7b40:1a4d:4320::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2606:7b40:1a4d:4340::/60",
     "provider": "AWS",
     "category": "hosting",
@@ -435073,6 +435055,12 @@
   },
   {
     "cidr": "2606:7b40:1a4d:8000::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4d:8320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435090,6 +435078,12 @@
     "version": 6
   },
   {
+    "cidr": "2606:7b40:1a4d:c320::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2606:7b40:1a4d:c340::/60",
     "provider": "AWS",
     "category": "hosting",
@@ -435097,6 +435091,12 @@
   },
   {
     "cidr": "2606:7b40:1a4e::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4e:320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435115,6 +435115,12 @@
   },
   {
     "cidr": "2606:7b40:1a4f::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4f:320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435157,6 +435163,12 @@
   },
   {
     "cidr": "2606:7b40:1a4f:8000::/60",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:7b40:1a4f:8320::/60",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -435919,6 +435931,12 @@
   },
   {
     "cidr": "2606:8140:500::/40",
+    "provider": "AWS",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2606:8140:600::/40",
     "provider": "AWS",
     "category": "hosting",
     "version": 6
@@ -869688,6 +869706,12 @@
     "version": 4
   },
   {
+    "cidr": "213.232.193.0/24",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "216.6.225.0/24",
     "provider": "Leaseweb",
     "category": "hosting",
@@ -870373,12 +870397,6 @@
   },
   {
     "cidr": "2a09:17c0:acab::/48",
-    "provider": "Leaseweb",
-    "category": "hosting",
-    "version": 6
-  },
-  {
-    "cidr": "2a09:17c1:11::/48",
     "provider": "Leaseweb",
     "category": "hosting",
     "version": 6
@@ -915798,6 +915816,12 @@
     "version": 4
   },
   {
+    "cidr": "82.47.119.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "82.47.158.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -915882,12 +915906,6 @@
     "version": 4
   },
   {
-    "cidr": "83.98.211.0/24",
-    "provider": "Ovh Cloud",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "83.136.214.0/23",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -915961,6 +915979,12 @@
   },
   {
     "cidr": "87.76.147.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "87.85.224.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -917796,6 +917820,12 @@
     "version": 4
   },
   {
+    "cidr": "178.83.162.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "178.83.197.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
@@ -917803,6 +917833,12 @@
   },
   {
     "cidr": "178.92.120.0/24",
+    "provider": "Ovh Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "178.93.223.0/24",
     "provider": "Ovh Cloud",
     "category": "hosting",
     "version": 4
@@ -922380,12 +922416,6 @@
     "version": 4
   },
   {
-    "cidr": "43.134.139.0/24",
-    "provider": "Tencent",
-    "category": "hosting",
-    "version": 4
-  },
-  {
     "cidr": "43.134.192.0/19",
     "provider": "Tencent",
     "category": "hosting",
@@ -924079,6 +924109,12 @@
   },
   {
     "cidr": "43.171.128.0/23",
+    "provider": "Tencent",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "43.171.192.0/19",
     "provider": "Tencent",
     "category": "hosting",
     "version": 4
@@ -942594,6 +942630,12 @@
     "version": 4
   },
   {
+    "cidr": "145.225.80.0/22",
+    "provider": "UpCloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "145.225.84.0/22",
     "provider": "UpCloud",
     "category": "hosting",
@@ -943687,6 +943729,12 @@
   },
   {
     "cidr": "64.177.208.0/21",
+    "provider": "Vultr",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "64.177.216.0/21",
     "provider": "Vultr",
     "category": "hosting",
     "version": 4
@@ -948696,12 +948744,6 @@
     "version": 4
   },
   {
-    "cidr": "31.22.91.124/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "31.25.11.143/32",
     "provider": "TOR",
     "category": "tor",
@@ -948763,12 +948805,6 @@
   },
   {
     "cidr": "37.114.50.142/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "37.114.63.5/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -948883,18 +948919,6 @@
   },
   {
     "cidr": "45.12.3.80/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "45.13.225.69/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "45.13.225.78/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949632,12 +949656,6 @@
     "version": 4
   },
   {
-    "cidr": "85.93.218.204/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "85.155.15.171/32",
     "provider": "TOR",
     "category": "tor",
@@ -950011,6 +950029,12 @@
   },
   {
     "cidr": "100.42.29.163/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "101.185.64.3/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -950665,12 +950689,6 @@
   },
   {
     "cidr": "107.175.123.189/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "107.175.123.194/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -951787,6 +951805,18 @@
   },
   {
     "cidr": "179.43.182.232/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "179.43.187.120/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "179.238.113.231/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -954048,6 +954078,12 @@
     "version": 4
   },
   {
+    "cidr": "194.53.137.156/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "194.55.167.14/32",
     "provider": "TOR",
     "category": "tor",
@@ -954150,19 +954186,13 @@
     "version": 4
   },
   {
-    "cidr": "198.167.206.142/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "198.167.206.150/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "198.167.206.209/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "198.167.206.248/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
