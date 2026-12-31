@@ -192,6 +192,12 @@
     "version": 4
   },
   {
+    "cidr": "2.16.46.0/23",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "2.16.48.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -4807,6 +4813,12 @@
   },
   {
     "cidr": "23.0.64.0/20",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "23.0.88.0/21",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -9745,6 +9757,12 @@
   },
   {
     "cidr": "23.42.0.0/20",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "23.42.16.0/20",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -17515,6 +17533,12 @@
   },
   {
     "cidr": "23.67.153.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "23.67.160.0/20",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -27450,6 +27474,12 @@
     "version": 4
   },
   {
+    "cidr": "23.219.84.0/23",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "23.219.86.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -28926,6 +28956,12 @@
     "version": 4
   },
   {
+    "cidr": "23.223.199.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "23.223.200.0/23",
     "provider": "Akamai",
     "category": "cdn",
@@ -30252,6 +30288,12 @@
     "version": 4
   },
   {
+    "cidr": "84.53.188.0/22",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "85.45.250.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -30277,6 +30319,12 @@
   },
   {
     "cidr": "88.221.2.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "88.221.4.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -30349,6 +30397,12 @@
   },
   {
     "cidr": "88.221.75.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "88.221.76.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -30631,6 +30685,12 @@
   },
   {
     "cidr": "92.122.72.0/22",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "92.122.96.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -31039,6 +31099,12 @@
   },
   {
     "cidr": "92.123.172.0/22",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "92.123.176.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -31789,6 +31855,12 @@
   },
   {
     "cidr": "95.101.63.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "95.101.64.0/22",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -35550,12 +35622,6 @@
     "version": 4
   },
   {
-    "cidr": "104.119.43.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "104.119.44.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -38262,6 +38328,18 @@
     "version": 4
   },
   {
+    "cidr": "172.225.134.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
+    "cidr": "172.225.135.0/24",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 4
+  },
+  {
     "cidr": "172.225.136.0/24",
     "provider": "Akamai",
     "category": "cdn",
@@ -39421,12 +39499,6 @@
   },
   {
     "cidr": "172.226.182.0/24",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 4
-  },
-  {
-    "cidr": "172.226.183.0/24",
     "provider": "Akamai",
     "category": "cdn",
     "version": 4
@@ -54324,12 +54396,6 @@
     "version": 6
   },
   {
-    "cidr": "2a02:26f7:b482::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
     "cidr": "2a02:26f7:b484::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -54882,6 +54948,12 @@
     "version": 6
   },
   {
+    "cidr": "2a02:26f7:ba40::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
     "cidr": "2a02:26f7:ba44::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -55045,6 +55117,12 @@
   },
   {
     "cidr": "2a02:26f7:bc40::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
+    "cidr": "2a02:26f7:bc44::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -55500,6 +55578,12 @@
     "version": 6
   },
   {
+    "cidr": "2a02:26f7:c144::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
     "cidr": "2a02:26f7:c148::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -55543,6 +55627,12 @@
   },
   {
     "cidr": "2a02:26f7:c1c4::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
+    "cidr": "2a02:26f7:c1c8::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -56370,12 +56460,6 @@
     "version": 6
   },
   {
-    "cidr": "2a02:26f7:c8a2::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
     "cidr": "2a02:26f7:c8c0::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -56706,12 +56790,6 @@
     "version": 6
   },
   {
-    "cidr": "2a02:26f7:cbc6::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
     "cidr": "2a02:26f7:cbcc::/48",
     "provider": "Akamai",
     "category": "cdn",
@@ -56797,12 +56875,6 @@
   },
   {
     "cidr": "2a02:26f7:ccc0::/48",
-    "provider": "Akamai",
-    "category": "cdn",
-    "version": 6
-  },
-  {
-    "cidr": "2a02:26f7:ccc2::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -57331,6 +57403,12 @@
   },
   {
     "cidr": "2a02:26f7:d1c4::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
+    "cidr": "2a02:26f7:d1c8::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -59731,6 +59809,12 @@
   },
   {
     "cidr": "2a02:26f7:ec4c::/48",
+    "provider": "Akamai",
+    "category": "cdn",
+    "version": 6
+  },
+  {
+    "cidr": "2a02:26f7:ec50::/48",
     "provider": "Akamai",
     "category": "cdn",
     "version": 6
@@ -68238,12 +68322,6 @@
     "version": 4
   },
   {
-    "cidr": "79.133.108.24/32",
-    "provider": "G-Core",
-    "category": "cdn",
-    "version": 4
-  },
-  {
     "cidr": "79.133.108.25/32",
     "provider": "G-Core",
     "category": "cdn",
@@ -76123,12 +76201,6 @@
   },
   {
     "cidr": "2a03:90c0:271:2801:1::23/128",
-    "provider": "G-Core",
-    "category": "cdn",
-    "version": 6
-  },
-  {
-    "cidr": "2a03:90c0:271:2801:1::24/128",
     "provider": "G-Core",
     "category": "cdn",
     "version": 6
@@ -357450,6 +357522,12 @@
     "version": 4
   },
   {
+    "cidr": "8.216.148.0/24",
+    "provider": "Alibaba",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "8.216.192.0/18",
     "provider": "Alibaba",
     "category": "hosting",
@@ -369805,18 +369883,6 @@
   },
   {
     "cidr": "240b:400f:8000::/33",
-    "provider": "Alibaba",
-    "category": "hosting",
-    "version": 6
-  },
-  {
-    "cidr": "240b:400f:fffe::/48",
-    "provider": "Alibaba",
-    "category": "hosting",
-    "version": 6
-  },
-  {
-    "cidr": "240b:400f:ffff::/48",
     "provider": "Alibaba",
     "category": "hosting",
     "version": 6
@@ -839910,6 +839976,12 @@
     "version": 4
   },
   {
+    "cidr": "1.201.69.0/24",
+    "provider": "Gabia",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "1.201.98.0/24",
     "provider": "Gabia",
     "category": "hosting",
@@ -839917,6 +839989,12 @@
   },
   {
     "cidr": "1.201.99.0/24",
+    "provider": "Gabia",
+    "category": "hosting",
+    "version": 4
+  },
+  {
+    "cidr": "1.201.100.0/24",
     "provider": "Gabia",
     "category": "hosting",
     "version": 4
@@ -854634,6 +854712,12 @@
     "version": 4
   },
   {
+    "cidr": "110.239.126.0/24",
+    "provider": "Huawei Cloud",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "110.239.127.0/24",
     "provider": "Huawei Cloud",
     "category": "hosting",
@@ -863520,6 +863604,12 @@
     "version": 4
   },
   {
+    "cidr": "82.25.53.0/24",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "82.25.166.0/23",
     "provider": "Leaseweb",
     "category": "hosting",
@@ -867720,6 +867810,12 @@
     "version": 4
   },
   {
+    "cidr": "177.29.238.0/24",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "178.16.235.0/24",
     "provider": "Leaseweb",
     "category": "hosting",
@@ -870138,6 +870234,24 @@
     "version": 6
   },
   {
+    "cidr": "2a01:e540:200::/40",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2a01:e541:2000::/36",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 6
+  },
+  {
+    "cidr": "2a01:e542:2000::/36",
+    "provider": "Leaseweb",
+    "category": "hosting",
+    "version": 6
+  },
+  {
     "cidr": "2a02:bc0::/32",
     "provider": "Leaseweb",
     "category": "hosting",
@@ -871885,12 +871999,6 @@
   },
   {
     "cidr": "2a13:fb00::/29",
-    "provider": "Leaseweb",
-    "category": "hosting",
-    "version": 6
-  },
-  {
-    "cidr": "2a14:6881::/32",
     "provider": "Leaseweb",
     "category": "hosting",
     "version": 6
@@ -943728,6 +943836,12 @@
     "version": 4
   },
   {
+    "cidr": "64.177.192.0/20",
+    "provider": "Vultr",
+    "category": "hosting",
+    "version": 4
+  },
+  {
     "cidr": "64.177.208.0/21",
     "provider": "Vultr",
     "category": "hosting",
@@ -949104,7 +949218,25 @@
     "version": 4
   },
   {
+    "cidr": "45.84.107.76/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "45.84.107.100/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "45.84.107.182/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "45.84.107.198/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949147,6 +949279,12 @@
   },
   {
     "cidr": "45.133.73.14/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "45.133.73.18/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949315,12 +949453,6 @@
   },
   {
     "cidr": "62.83.158.107/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "62.84.172.195/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -949830,12 +949962,6 @@
     "version": 4
   },
   {
-    "cidr": "91.219.237.39/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "92.118.39.123/32",
     "provider": "TOR",
     "category": "tor",
@@ -950053,12 +950179,6 @@
   },
   {
     "cidr": "102.130.127.117/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "102.135.10.34/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -950694,6 +950814,12 @@
     "version": 4
   },
   {
+    "cidr": "107.175.123.194/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "107.175.202.162/32",
     "provider": "TOR",
     "category": "tor",
@@ -950862,6 +950988,12 @@
     "version": 4
   },
   {
+    "cidr": "109.234.74.119/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "109.237.27.11/32",
     "provider": "TOR",
     "category": "tor",
@@ -950952,6 +951084,12 @@
     "version": 4
   },
   {
+    "cidr": "141.11.139.101/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "141.76.72.140/32",
     "provider": "TOR",
     "category": "tor",
@@ -950989,12 +951127,6 @@
   },
   {
     "cidr": "143.20.185.77/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "143.105.25.54/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -951162,6 +951294,12 @@
     "version": 4
   },
   {
+    "cidr": "148.227.86.67/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "149.202.79.101/32",
     "provider": "TOR",
     "category": "tor",
@@ -951289,12 +951427,6 @@
   },
   {
     "cidr": "152.53.32.167/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
-    "cidr": "152.53.55.140/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -954186,7 +954318,7 @@
     "version": 4
   },
   {
-    "cidr": "198.167.206.209/32",
+    "cidr": "198.167.206.247/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4
@@ -955044,12 +955176,6 @@
     "version": 4
   },
   {
-    "cidr": "213.210.4.3/32",
-    "provider": "TOR",
-    "category": "tor",
-    "version": 4
-  },
-  {
     "cidr": "216.73.159.75/32",
     "provider": "TOR",
     "category": "tor",
@@ -955074,7 +955200,19 @@
     "version": 4
   },
   {
+    "cidr": "217.86.157.186/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
     "cidr": "217.154.92.188/32",
+    "provider": "TOR",
+    "category": "tor",
+    "version": 4
+  },
+  {
+    "cidr": "217.156.49.33/32",
     "provider": "TOR",
     "category": "tor",
     "version": 4

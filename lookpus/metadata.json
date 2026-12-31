@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "lookup_version": "0.1.0",
-  "generated": "2026-12-30T05:44:57.555231+00:00",
+  "generated": "2026-12-31T05:42:51.822467+00:00",
   "providers": 55,
   "categories": 4,
-  "prefixes": 159181,
+  "prefixes": 159204,
   "providers_stats": [
     {
       "provider": "Akamai",
       "category": "cdn",
-      "prefixes": 10233
+      "prefixes": 10247
     },
     {
       "provider": "Bunny",
@@ -34,7 +34,7 @@
     {
       "provider": "G-Core",
       "category": "cdn",
-      "prefixes": 1793
+      "prefixes": 1791
     },
     {
       "provider": "Quic-cloud",
@@ -169,7 +169,7 @@
     {
       "provider": "Alibaba",
       "category": "hosting",
-      "prefixes": 2454
+      "prefixes": 2453
     },
     {
       "provider": "AWS",
@@ -194,7 +194,7 @@
     {
       "provider": "Gabia",
       "category": "hosting",
-      "prefixes": 156
+      "prefixes": 158
     },
     {
       "provider": "Google Cloud",
@@ -214,7 +214,7 @@
     {
       "provider": "Huawei Cloud",
       "category": "hosting",
-      "prefixes": 683
+      "prefixes": 684
     },
     {
       "provider": "IBM Cloud",
@@ -224,7 +224,7 @@
     {
       "provider": "Leaseweb",
       "category": "hosting",
-      "prefixes": 2047
+      "prefixes": 2051
     },
     {
       "provider": "Linode",
@@ -269,7 +269,7 @@
     {
       "provider": "Vultr",
       "category": "hosting",
-      "prefixes": 499
+      "prefixes": 500
     },
     {
       "provider": "Yandex",
@@ -279,7 +279,7 @@
     {
       "provider": "TOR",
       "category": "tor",
-      "prefixes": 1344
+      "prefixes": 1348
     }
   ]
 }
